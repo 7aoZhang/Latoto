@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>回收站</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 h-screen flex flex-col font-sans select-none overflow-hidden">
+    <!-- Status Bar -->
+    <div class="h-12 w-full flex justify-between items-center px-6 pt-2 text-sm font-medium text-gray-800 z-10 bg-white">
+        <span>9:41</span>
+        <div class="flex space-x-2">
+            <i class="fas fa-signal"></i>
+            <i class="fas fa-wifi"></i>
+            <i class="fas fa-battery-full"></i>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <div class="px-4 py-2 bg-white flex items-center justify-between border-b border-gray-100">
+        <button class="w-10 h-10 flex items-center justify-center rounded-full active:bg-gray-100 text-gray-600">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <h1 class="text-lg font-bold text-gray-900">回收站</h1>
+        <button class="text-sm font-medium text-blue-600 px-2">选择</button>
+    </div>
+
+    <!-- Stats -->
+    <div class="bg-white px-6 py-4 mb-2 shadow-sm">
+        <div class="flex justify-between items-center">
+            <div>
+                <p class="text-2xl font-bold text-gray-900">32</p>
+                <p class="text-xs text-gray-500">张照片</p>
+            </div>
+            <div class="text-right">
+                <p class="text-2xl font-bold text-green-600">480 MB</p>
+                <p class="text-xs text-gray-500">可释放空间</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Photo Grid -->
+    <div class="flex-1 overflow-y-auto p-2">
+        <div class="grid grid-cols-3 gap-2">
+            <!-- Items -->
+            <div class="aspect-square bg-gray-200 rounded-lg overflow-hidden relative group">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" class="w-full h-full object-cover">
+                <div class="absolute top-1 right-1 w-5 h-5 bg-white/80 rounded-full border border-gray-300"></div>
+            </div>
+            <div class="aspect-square bg-gray-200 rounded-lg overflow-hidden relative">
+                <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" class="w-full h-full object-cover">
+            </div>
+            <div class="aspect-square bg-gray-200 rounded-lg overflow-hidden relative">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" class="w-full h-full object-cover">
+            </div>
+            <div class="aspect-square bg-gray-200 rounded-lg overflow-hidden relative">
+                <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" class="w-full h-full object-cover">
+            </div>
+             <div class="aspect-square bg-gray-200 rounded-lg overflow-hidden relative">
+                <img src="https://images.unsplash.com/photo-1526925539332-aa3b66e35444?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" class="w-full h-full object-cover">
+            </div>
+            <div class="aspect-square bg-gray-200 rounded-lg overflow-hidden relative">
+                <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" class="w-full h-full object-cover">
+            </div>
+            <div class="aspect-square bg-gray-200 rounded-lg overflow-hidden relative">
+                <img src="https://images.unsplash.com/photo-1551963831-b3b1ca40c98e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" class="w-full h-full object-cover">
+            </div>
+        </div>
+        <div class="h-24"></div> <!-- Spacer for footer -->
+    </div>
+
+    <!-- Bottom Actions -->
+    <div class="absolute bottom-0 w-full bg-white border-t border-gray-100 p-4 pb-8 flex justify-between items-center shadow-lg">
+        <button class="flex flex-col items-center px-4 text-blue-600">
+            <i class="fas fa-undo mb-1 text-lg"></i>
+            <span class="text-xs font-medium">恢复</span>
+        </button>
+        
+        <button class="flex flex-col items-center px-4 text-red-500">
+            <i class="fas fa-trash-alt mb-1 text-lg"></i>
+            <span class="text-xs font-medium">删除</span>
+        </button>
+        
+        <button class="flex flex-col items-center px-4 text-gray-900">
+            <i class="fas fa-dumpster-fire mb-1 text-lg"></i>
+            <span class="text-xs font-medium">全部删除</span>
+        </button>
+    </div>
+</body>
+</html>

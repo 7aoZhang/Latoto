@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>权限拒绝</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-white h-screen flex flex-col font-sans select-none">
+    <!-- Status Bar -->
+    <div class="h-12 w-full flex justify-between items-center px-6 pt-2 text-sm font-medium text-gray-800 z-10">
+        <span>9:41</span>
+        <div class="flex space-x-2">
+            <i class="fas fa-signal"></i>
+            <i class="fas fa-wifi"></i>
+            <i class="fas fa-battery-full"></i>
+        </div>
+    </div>
+
+    <!-- Content -->
+    <div class="flex-1 flex flex-col items-center justify-center px-8 text-center">
+        <div class="w-24 h-24 bg-red-100 rounded-3xl flex items-center justify-center mb-8 shadow-sm">
+            <i class="fas fa-lock text-4xl text-red-500"></i>
+        </div>
+        
+        <h1 class="text-3xl font-bold text-gray-900 mb-4">无法访问你的照片</h1>
+        
+        <p class="text-lg text-gray-600 mb-8">请在系统设置中开启照片权限</p>
+        
+        <button class="w-full py-4 bg-gray-900 text-white rounded-2xl font-semibold shadow-lg active:scale-95 transition-transform">
+            前往系统设置
+        </button>
+    </div>
+</body>
+</html>
